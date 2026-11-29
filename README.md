@@ -6,8 +6,4 @@ Comparisons always stay in one dimension: length with length, height with height
 
 Each round shows a reference object with its real size. Slide to resize the mystery object and lock it in. Your guess stays as a faded dashed outline while the picture grows or shrinks to the real size, then up to 10 stars light up one by one for how close you were (no percentages). 5 rounds, 50 stars in total. Best score saves in the browser (localStorage key `size-it-up:best-stars-10`).
 
-There are 22 everyday things (animals, a chair, a grown-up, a car, a bus, a house, a 4-floor apartment block, a deck of cards, a Lego brick and figure, a broom, an apple, a banana and more). Each game draws 5 random pairs from the same pool, never more than 15 times apart, so every guess is possible to estimate.
-
-All art is simple inline SVG made for this game. Sizes and sources are listed in the "Where the sizes come from" panel in the game. House style follows the Pond [STYLE_GUIDE](https://github.com/torothefrog/pond/blob/main/STYLE_GUIDE.md): pond palette, bundled Nunito (SIL OFL, see `assets/fonts/OFL.txt`), uppercase kids' UI.
-
-Inspired by Magnitudle's Size It Up (https://magnitudle.com/size-it-up). No Magnitudle art or data is used.
+There are 19 everyday things. Bus and whale are length only; giraffe and elephant are height only; only pencil, VW Golf and Lego 2x4 brick appear in both pools (their art has matching proportions). Others: cat, house mouse, medium apple and banana, playing card, dining chair, grown-up, door, broom, two-storey house, 4-floor apartment block, Lego minifigure. Each game draws 5 random pairs from one pool, never more than 15 times apart. Exact sizes and sources (and which values are only typical) are in the in-game panel.
