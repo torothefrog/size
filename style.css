@@ -1,0 +1,196 @@
+/* Size It Up - Pond house style (see github.com/torothefrog/pond STYLE_GUIDE.md) */
+
+@font-face {
+  font-family: "Nunito";
+  src: url("assets/fonts/nunito-latin-ext.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+}
+
+:root {
+  --bg: #0b1d13;
+  --bg2: #123324;
+  --card: #1d5c38;
+  --pad-light: #2e8b57;
+  --accent: #7ee081;
+  --accent2: #7ee0c2;
+  --lily: #f2b8c6;
+  --text: #e8f5e9;
+  --muted: #9fc8aa;
+  --danger: #e2543e;
+  --gold: #ffb703;
+  --sat: env(safe-area-inset-top, 0px);
+  --sab: env(safe-area-inset-bottom, 0px);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html { background-color: var(--bg); }
+html, body { min-height: 100%; }
+
+body {
+  font-family: 'Nunito', 'Segoe UI', sans-serif;
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(46, 139, 87, 0.35), transparent),
+    radial-gradient(ellipse 60% 40% at 85% 110%, rgba(46, 139, 87, 0.2), transparent),
+    var(--bg);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  user-select: none;
+  overflow-x: hidden;
+}
+
+#app {
+  width: 100%;
+  max-width: 640px;
+  padding: calc(10px + var(--sat)) 14px calc(20px + var(--sab));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+h1 {
+  font-size: clamp(24px, 5.5vw, 34px);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text);
+}
+h1::first-letter { color: var(--accent); }
+
+.badge {
+  background: var(--card);
+  border: 1px solid rgba(126, 224, 129, 0.25);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--text);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.badge .ic { width: 20px; height: 20px; display: block; }
+
+.stars { min-height: 34px; margin: 2px 0 6px; }
+
+.card {
+  width: 100%;
+  background: var(--bg2);
+  border: 1px solid rgba(126, 224, 129, 0.25);
+  border-radius: 22px;
+  padding: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+#q-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 2px 0 8px;
+}
+#q-icon { flex: 0 0 auto; display: flex; }
+#q-icon svg { width: 30px; height: 30px; display: block; }
+#q {
+  font-size: clamp(17px, 4.6vw, 22px);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+#round-num {
+  flex: 0 0 auto;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--muted);
+  border: 1px solid rgba(126, 224, 129, 0.25);
+  border-radius: 999px;
+  padding: 2px 9px;
+}
+
+#stage {
+  width: 100%;
+  height: min(46vh, 320px);
+  border-radius: 16px;
+  background:
+    radial-gradient(ellipse 90% 45% at 50% -12%, rgba(46, 139, 87, 0.4), transparent),
+    linear-gradient(#123324, #0b1d13);
+  display: block;
+}
+#stage text {
+  font-family: 'Nunito', 'Segoe UI', sans-serif;
+}
+
+input[type=range] {
+  width: 100%;
+  height: 48px;
+  accent-color: var(--accent);
+  margin: 8px 0 2px;
+  cursor: pointer;
+}
+
+.hint {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+#msg {
+  min-height: 56px;
+  font-size: clamp(17px, 4.4vw, 21px);
+  font-weight: 800;
+  text-transform: uppercase;
+  padding: 4px;
+}
+#msg small {
+  display: block;
+  font-weight: 600;
+  font-size: 13px;
+  color: var(--muted);
+  text-transform: none;
+  margin-top: 2px;
+}
+
+button {
+  font-family: inherit;
+  font-size: 22px;
+  font-weight: 800;
+  text-transform: uppercase;
+  border: 0;
+  border-radius: 16px;
+  background: var(--pad-light);
+  color: #fff;
+  padding: 14px 30px;
+  min-width: 220px;
+  min-height: 56px;
+  cursor: pointer;
+  box-shadow: 0 4px 0 var(--card), 0 6px 10px rgba(0, 0, 0, 0.35);
+  transition: transform .08s, box-shadow .08s;
+}
+button:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--card), 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+details {
+  margin: 14px 4px;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: left;
+  user-select: text;
+}
+details summary { cursor: pointer; font-weight: 700; }
